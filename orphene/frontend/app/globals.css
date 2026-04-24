@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: radial-gradient(circle at 10% 15%, rgba(243, 154, 115, 0.22), transparent 34%),
+    radial-gradient(circle at 85% 10%, rgba(195, 106, 166, 0.2), transparent 30%),
+    #0f0b11;
+  color: #f7ece6;
+}
+
+.orphene-card {
+  @apply rounded-2xl border border-white/10 bg-[#1d1620]/80 shadow-xl;
+}
